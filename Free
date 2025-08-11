@@ -1,0 +1,11 @@
+echo "free vps by rajveer"
+echo "start free vps"
+apt update
+apt upgrade -y
+apt install neofetch 
+neofetch
+apt install tmate
+tmate
+
+
+echo "vps done"
